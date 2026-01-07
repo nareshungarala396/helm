@@ -3,7 +3,7 @@ kind: Service
 metadata:
   name: service-nginx
 spec:
-  type: {{ .Values.servive.type }}
+  type: {{ .Values.service.type }}
   selector:
       purpose: helm-demo
       project: roboshop
