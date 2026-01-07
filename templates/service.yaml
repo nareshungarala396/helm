@@ -5,11 +5,11 @@ metadata:
 spec:
   type: {{ .Values.servive.type }}
   selector:
-    project: roboshop
-    component: frontend
-    environment: dev
+      purpose: helm-demo
+      project: roboshop
   ports:
   - protocol: TCP
     port: {{ .Values.service.port }} # service port
     targetPort: 80 # container port
+    nodePort: 30007
     
