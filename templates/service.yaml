@@ -8,8 +8,8 @@ spec:
       purpose: helm-demo
       project: roboshop
   ports:
-  - protocol: TCP
-    port: {{ .Values.service.port }} # service port
-    targetPort: 80 # container port
-    nodePort: 30007
+    - protocol: TCP
+      port: {{ .Values.service.serviceport }} # service port
+      targetPort: 80 # container port
+      nodePort: 30007
     
